@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Đoàn Nhật Lam</title>
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/x-icon" href="image/favicon.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- Loading -->
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Scroll Top -->
+  <button id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Particles -->
+  <div class="particles"></div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="../index.html" class="logo">Lam<span>Dev</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Trang chủ</a></li>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#services">Dịch vụ</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#timeline">Hành trình</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+        <li><a href="Web/index.html">LAB_THUCHANH</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+
+      <div class="hero-text reveal">
+        <p class="hero-subtitle">Xin chào, tôi là Đoàn Nhật Lam</p>
+
+        
+
+
+        <p class="hero-description">
+          Frontend Developer đam mê xây dựng giao diện hiện đại,
+          responsive và trải nghiệm người dùng chuyên nghiệp.
+          Tôi luôn hướng đến việc tạo ra những sản phẩm web đẹp,
+          nhanh và tối ưu.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn primary-btn">Hire Me</a>
+          <a href="#" class="btn secondary-btn">Download CV</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-image reveal">
+        <div class="image-wrapper">
+          <img src="image/me.png" alt="avatar" loading="lazy">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Giới thiệu</p>
+        <h2>Về bản thân tôi</h2>
+      </div>
+
+      <div class="about-content">
+
+        <div class="about-left reveal">
+          <h3>Frontend Developer trẻ đầy nhiệt huyết</h3>
+
+          <p>
+            Tôi là sinh viên ngành Công nghệ Thông tin với định hướng trở thành Frontend Developer chuyên nghiệp.
+            Tôi yêu thích việc thiết kế giao diện hiện đại và tạo trải nghiệm người dùng tối ưu.
+          </p>
+
+          <p>
+            Tôi có kinh nghiệm xây dựng các dự án website bằng HTML, CSS, JavaScript và đang tiếp tục học ReactJS,
+            NodeJS cũng như các công nghệ hiện đại khác.
+          </p>
+
+          <div class="about-info">
+            <div>
+              <span>Học vấn:</span>
+              <p>Trường Đại học Công nghệ Sài Gòn</p>
+            </div>
+
+            <div>
+              <span>Mục tiêu:</span>
+              <p>FullStack Developer chuyên nghiệp</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+
+          <div class="stat-card">
+            <h3 class="counter" data-target="20">1</h3>
+            <p>Dự án hoàn thành</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 class="counter" data-target="12">10</h3>
+            <p>Công nghệ đã học</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 class="counter" data-target="3">2023</h3>
+            <p>Năm học lập trình</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 class="counter" data-target="100">100</h3>
+            <p>% Đam mê công nghệ</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Kỹ năng</p>
+        <h2>Kỹ năng chuyên môn</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-header">
+            <h3>HTML5</h3>
+            <span>100%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" data-width="95%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-header">
+            <h3>CSS3</h3>
+            <span>100%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" data-width="92%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-header">
+            <h3>JavaScript</h3>
+            <span>88%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" data-width="88%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-header">
+            <h3>ReactJS</h3>
+            <span>75%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" data-width="75%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-header">
+            <h3>NodeJS</h3>
+            <span>70%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" data-width="70%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-header">
+            <h3>SQL Server</h3>
+            <span>90%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress" data-width="80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services section" id="services">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Dịch vụ</p>
+        <h2>Dịch vụ tôi cung cấp</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <i class="fa-solid fa-code"></i>
+          <h3>Frontend Development</h3>
+          <p>Thiết kế giao diện web hiện đại, responsive và tối ưu hiệu năng.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <i class="fa-solid fa-palette"></i>
+          <h3>UI/UX Design</h3>
+          <p>Xây dựng trải nghiệm người dùng trực quan và chuyên nghiệp.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <h3>Responsive Design</h3>
+          <p>Tối ưu website trên mọi thiết bị desktop, tablet và mobile.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Web Design</h3>
+          <p>Thiết kế website hiện đại theo phong cách SaaS và doanh nghiệp.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects section" id="projects">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Dự án</p>
+        <h2>Dự án nổi bật</h2>
+      </div>
+
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">Tất cả</button>
+        <button class="filter-btn" data-filter="web">Website</button>
+        <button class="filter-btn" data-filter="app">Ứng dụng</button>
+        <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal" data-category="web">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" alt="project" loading="lazy">
+
+          <div class="project-content">
+            <h3>E-commerce Website</h3>
+            <p>Website bán hàng hiện đại với giao diện chuyên nghiệp.</p>
+
+            <div class="tech-stack">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-buttons">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1200&auto=format&fit=crop" alt="project" loading="lazy">
+
+          <div class="project-content">
+            <h3>News Portal</h3>
+            <p>Website báo điện tử lấy cảm hứng từ VNExpress.</p>
+
+            <div class="tech-stack">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JS</span>
+            </div>
+
+            <div class="project-buttons">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="dashboard">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" alt="project" loading="lazy">
+
+          <div class="project-content">
+            <h3>Dashboard Admin</h3>
+            <p>Dashboard quản trị dữ liệu hiện đại và trực quan.</p>
+
+            <div class="tech-stack">
+              <span>ChartJS</span>
+              <span>CSS Grid</span>
+              <span>JS</span>
+            </div>
+
+            <div class="project-buttons">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop" alt="project" loading="lazy">
+
+          <div class="project-content">
+            <h3>Movie Website</h3>
+            <p>Trang web xem phim với giao diện Netflix hiện đại.</p>
+
+            <div class="tech-stack">
+              <span>API</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+
+            <div class="project-buttons">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="app">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="project" loading="lazy">
+
+          <div class="project-content">
+            <h3>Task Management App</h3>
+            <p>Ứng dụng quản lý công việc hỗ trợ localStorage.</p>
+
+            <div class="tech-stack">
+              <span>JavaScript</span>
+              <span>LocalStorage</span>
+              <span>CSS</span>
+            </div>
+
+            <div class="project-buttons">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="app">
+          <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?q=80&w=1200&auto=format&fit=crop" alt="project" loading="lazy">
+
+          <div class="project-content">
+            <h3>Weather App</h3>
+            <p>Ứng dụng thời tiết với giao diện hiện đại và animation đẹp.</p>
+
+            <div class="tech-stack">
+              <span>API</span>
+              <span>JavaScript</span>
+              <span>CSS</span>
+            </div>
+
+            <div class="project-buttons">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline section" id="timeline">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Hành trình</p>
+        <h2>Quá trình học tập</h2>
+      </div>
+
+      <div class="timeline-wrapper">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2023 - Bắt đầu học lập trình</h3>
+            <p>Tìm hiểu HTML, CSS và JavaScript cơ bản.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2024 - Xây dựng dự án thực tế</h3>
+            <p>Hoàn thành các dự án frontend responsive hiện đại.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2025 - Học ReactJS & Backend</h3>
+            <p>Mở rộng kiến thức ReactJS, NodeJS và SQL Server.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Đánh giá</p>
+        <h2>Nhận xét từ cộng tác</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <img src="image/dog.jpg" alt="avatar">
+          <h3>Trần Minh Anh</h3>
+          <span>UI Designer</span>
+          <p>
+            Lam có khả năng thiết kế giao diện rất hiện đại và tối ưu trải nghiệm người dùng.
+          </p>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <img src="image/panda.jpg" alt="avatar">
+          <h3>Phạm Quốc Bảo</h3>
+          <span>Frontend Developer</span>
+          <p>
+            Khả năng xử lý responsive và animation rất tốt, code sạch và dễ bảo trì.
+          </p>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <img src="image/tiger.png" alt="avatar">
+          <h3>Lê Thanh Vy</h3>
+          <span>Project Manager</span>
+          <p>
+            Tinh thần học hỏi cao và luôn hoàn thành công việc đúng tiến độ.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <p>Liên hệ</p>
+        <h2>Liên hệ với tôi</h2>
+      </div>
+
+      <div class="contact-wrapper">
+
+        <div class="contact-info reveal">
+          <h3>Thông tin liên hệ</h3>
+
+          <p>
+            Nếu bạn cần thiết kế website hiện đại hoặc muốn hợp tác,
+            hãy liên hệ với tôi.
+          </p>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>nhatlamdoan835@gmail.com</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>0354 081 576</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>TP. Hồ Chí Minh, Việt Nam</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+
+          <input type="text" id="name" placeholder="Họ và tên">
+          <input type="email" id="email" placeholder="Email">
+          <textarea id="message" rows="6" placeholder="Tin nhắn"></textarea>
+
+          <button type="submit" class="btn primary-btn">Gửi tin nhắn</button>
+
+          <p class="form-message"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <h3>Đoàn Nhật Lam</h3>
+
+      <div class="footer-links">
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <p>© 2026 Đoàn Nhật Lam. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

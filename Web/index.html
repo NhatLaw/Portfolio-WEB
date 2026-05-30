@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../image/favicon.png">
+    <title>Danh sách Lab</title>
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+        body{
+            font-family:'Inter',sans-serif;
+            min-height:100vh;
+            background:radial-gradient(circle at top left,rgba(139,92,246,0.35),transparent 35%),#0f172a;
+            color:white;
+        }
+        
+        main{
+            padding-top:150px;
+            padding-bottom:80px;
+            width:90%;
+            margin:auto;
+        }
+        .title{
+            text-align:center;
+            font-size:54px;
+            font-weight:800;
+            margin-bottom:70px;
+            opacity:0;
+            transform:translateY(40px);
+            animation:fadeUp 1s ease forwards;
+        }
+        .title span{
+            color:#8b5cf6;
+        }
+
+        .lab-card:nth-child(1){
+            animation-delay:0.1s;
+        }
+        .lab-card:nth-child(2){
+            animation-delay:0.3s;
+        }
+        .lab-card:nth-child(3){
+            animation-delay:0.5s;
+        }
+        .lab-card:nth-child(4){
+            animation-delay:0.7s;
+        }
+        .lab-card:nth-child(5){
+            animation-delay:0.9s;
+        }
+        .lab-card:nth-child(6){
+            animation-delay:1.1s;
+        }
+        .lab-card:nth-child(7){
+            animation-delay:1.3s;
+        }
+        .lab-card:nth-child(8){
+            animation-delay:1.5s;
+        }
+        .lab-container{
+            display:grid;
+
+            grid-template-columns:
+            repeat(auto-fit,minmax(320px,1fr));
+
+            gap:30px;
+
+            align-items:stretch;
+        }
+
+        .lab-card{
+            background:rgba(255,255,255,0.05);
+
+            border:1px solid rgba(255,255,255,0.08);
+
+            border-radius:24px;
+
+            padding:30px;
+
+            backdrop-filter:blur(14px);
+
+            transition:0.4s;
+
+            min-height:320px;
+
+            display:flex;
+            flex-direction:column;
+            justify-content:space-between;
+
+            opacity:0;
+            transform:translateY(40px);
+
+            animation:fadeUp 1s ease forwards;
+        }
+
+        .lab-card:hover{
+            transform:
+            translateY(-10px);
+
+            border:1px solid rgba(139,92,246,0.5);
+
+            box-shadow:
+            0 0 30px rgba(139,92,246,0.25);
+        }
+
+        .lab-card h2{
+            font-size:38px;
+
+            margin-bottom:30px;
+
+            line-height:1.3;
+        }
+
+        .lab-card ul{
+            list-style:none;
+
+            display:flex;
+            flex-direction:column;
+
+            gap:18px;
+
+            margin-bottom:25px;
+        }
+
+        .lab-card ul li{
+            width:100%;
+        }
+
+        .lab-card ul li a{
+            text-decoration:none;
+
+            color:white;
+
+            width:100%;
+
+            display:block;
+
+            text-align:center;
+
+            padding:14px 20px;
+
+            border-radius:14px;
+
+            font-size:22px;
+
+            font-weight:600;
+
+            background:linear-gradient(
+            135deg,
+            #6366f1,
+            #8b5cf6,
+            #06b6d4
+            );
+
+            transition:0.4s;
+
+            box-shadow:
+            0 0 20px rgba(99,102,241,0.3);
+        }
+
+        .lab-card ul li a:hover{
+            transform:
+            translateY(-5px)
+            scale(1.03);
+
+            box-shadow:
+            0 0 30px rgba(139,92,246,0.5);
+        }
+        .btn{
+            margin-top:25px;
+            display:inline-block;
+            text-decoration:none;
+            color:white;
+            padding:14px 30px;
+            border-radius:14px;
+            font-size:18px;
+            font-weight:600;
+            background:linear-gradient(
+            135deg,
+            #6366f1,
+            #8b5cf6,
+            #06b6d4
+            );
+
+            transition:0.4s;
+
+            box-shadow:
+            0 0 20px rgba(99,102,241,0.3);
+        }
+
+        .btn:hover{
+            transform:
+            translateY(-5px)
+            scale(1.05);
+
+            box-shadow:
+            0 0 30px rgba(139,92,246,0.5);
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            width:100%;
+
+            padding:30px;
+
+            text-align:center;
+
+            background:rgba(255,255,255,0.04);
+
+            border-top:1px solid rgba(255,255,255,0.08);
+
+            color:#cbd5e1;
+        }
+
+        /* ================= ANIMATION ================= */
+
+        @keyframes fadeUp{
+
+            from{
+                opacity:0;
+                transform:translateY(40px);
+            }
+
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:900px){
+            header{
+                padding:0 30px;
+            }
+            nav{
+                display:none;
+            }
+            .title{
+                font-size:40px;
+            }
+        }
+        nav a.active{
+            color:#8b5cf6;
+        }
+
+        nav a.active::after{
+            width:100%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <a href="../index.html" class="logo">Lam<span>Dev</span></a>
+        <nav>
+            <a href="../index.html">Trang chủ</a>
+            <a href="../index.html#about">Giới thiệu</a>
+            <a href="../index.html#skills">Kỹ năng</a>
+            <a href="../index.html#services">Dịch vụ</a>
+            <a href="../index.html#projects">Dự án</a>
+            <a href="../index.html#timeline">Hành trình</a>
+            <a href="../index.html#contact">Liên hệ</a>
+            <a href="index.html"  class="active">LAB_THUCHANH</a>
+        </nav>
+        <div class="menu-icons">
+            <div class="circle-btn">
+                <i class="fa-solid fa-moon"></i>
+            </div>
+        </div>
+    </header>
+    <!-- MAIN -->
+    <main>
+        <h1 class="title">DANH SÁCH <span>LAB THỰC HÀNH</span></h1>
+        <div class="lab-container">
+            <!-- LAB 1 -->
+            <div class="lab-card">
+                <h2>LAB 1: HTML</h2>
+                <ul>
+                    <li><a href="TH_LAB1/index.html" class="btn">LAB 1</a></li>
+                </ul>
+            </div>
+
+            <!-- LAB 2 -->
+            <div class="lab-card">
+                <h2>LAB 2: TABLE & LIST</h2>
+                <ul>
+                    <li><a href="TH_LAB2/lab02_bai1.html" class="btn">LAB2_1</a></li>
+                    <li><a href="TH_LAB2/lab02_bai2.html" class="btn">LAB2_2</a></li>
+                    <li><a href="TH_LAB2/lab02_bai3.html" class="btn">LAB2_3</a></li>
+                </ul>
+            </div>
+            <!-- LAB 3 -->
+            <div class="lab-card">
+                <h2>LAB 3: FRAME & FORM</h2>
+                <ul>
+                    <li><a href="TH_LAB3/lab03_bai1.html" class="btn">LAB3_1</a></li>
+                    <li><a href="TH_LAB3/lab03_bai2.html" class="btn">LAB3_2</a></li>
+                    <li><a href="TH_LAB3/lab03_bai3.html" class="btn">LAB3_3</a></li>
+                </ul>
+            </div>
+            <!-- LAB 4 -->
+            <div class="lab-card">
+                <h2>LAB 4: CSS cơ bản</h2>
+                <ul>
+                    <li><a href="TH_LAB4/lab04_bai1.html" class="btn">LAB4_1</a></li>
+                    <li><a href="TH_LAB4/lab04_bai2.html" class="btn">LAB4_2</a></li>
+                    <li><a href="TH_LAB4/lab04_bai3.html" class="btn">LAB4_3</a></li>
+                </ul>
+            </div>
+            <!-- LAB 5 -->
+            <div class="lab-card">
+                <h2>LAB 5: Các thuộc tính CSS</h2>
+                <ul>
+                    <li><a href="TH_LAB5/lab05_bai1.html" class="btn">LAB5_1</a></li>
+                    <li><a href="TH_LAB5/lab05_bai2/index.html" class="btn">LAB5_2</a></li>
+                    <li><a href="TH_LAB5/lab05_bai3/index.html" class="btn">LAB5_3</a></li>
+                </ul>
+            </div>
+            <!-- LAB 6 -->
+            <div class="lab-card">
+                <h2>LAB 6: Xây dựng Layout Responsive bằng CSS</h2>
+                <ul>
+                    <li><a href="TH_LAB6/lab06_menu-reponsive.html" class="btn">LAB6_1</a></li>
+                    <li><a href="TH_LAB6/Bai_2_Minh_hoa_layout/index.html" class="btn">LAB6_2</a></li>
+                    <li><a href="TH_LAB6/Bai_2_Minh_hoa_layout/index.html" class="btn">LAB6_3</a></li>
+                </ul>
+            </div>
+            <!-- LAB 7 -->
+            <div class="lab-card">
+                <h2>LAB 7: JAVASCRIPT</h2>
+                <ul>
+                    <li><a href="TH_LAB7/Vi_du/index.html" class="btn">LAB7_1</a></li>
+                    <li><a href="TH_LAB7/demo_bai_2/index.html" class="btn">LAB7_2</a></li>
+                    
+                </ul>
+            </div>
+            <!-- LAB 8 -->
+            <div class="lab-card">
+                <h2>LAB 8: JAVASCRIPT NÂNG CAO</h2>
+                <ul>
+                    <li><a href="TH_LAB8/Vi_du_1/index.html" class="btn">LAB8_1</a></li>
+                    <li><a href="TH_LAB8/Vi_du_2/index.html" class="btn">LAB8_2</a></li>
+                    <li><a href="TH_LAB8/Vi_du_2/index.html" class="btn">LAB8_3</a></li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 LamDev | Portfolio Website
+
+    </footer>
+
+</body>
+</html>
