@@ -4,74 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
-        body{
-            padding: 0;
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
+        *{
+            box-sizing: border-box;
         }
-        .topnav {
-            background-color: #333;
-            overflow: hidden;
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+        .topnav{
+            display: flex;
+            background-color: aquamarine;
+            position:relative;
         }
         .topnav a{
-            display: block;
-            float: left;
-            text-align: center;
-            font-size: 17px;
-            padding: 14px 16px;
+            color:black;
             text-decoration: none;
-            color: white;
+            padding: 14px 20px;
         }
         .topnav a:hover{
-            background-color: lightskyblue;
+            background-color: cadetblue;
             font-weight: bolder;
-            color: blue;
+            color:rebeccapurple
         }
-        .topnav .icon{
+        .icon{
             display: none;
         }
-        @media screen and (max-width: 500px) {
+        @media screen and (max-width: 576px){
+            .topnav{
+                justify-content: space-between;
+            }
             .topnav a:not(:first-child){
                 display: none;
             }
-            .topnav a.icon{
-                float: right;
+            .icon{
                 display: block;
-                transition: 0.3 ease-in-out;
+                font-size: 25px;
+                cursor: pointer;
             }
-        }
-        @media screen and (max-width:500px) {
-            .topnav.responsive {
-                position: relative;
-                transition: 0.3 ease-in-out;
-            }
-            .topnav.responsive .icon{
-                position: absolute;
-                right: 0;
-                top: 0;
-                transition: 0.3s ease-in-out;
+            .topnav.responsive{
+                flex-direction:column;
             }
             .topnav.responsive a{
-                float: none;
-                text-align: left;
-                display: block;
-                /* float: left; */
-                transition: 0.3s ease-in-out;
+                display:block;
+            }
+            .topnav.responsive .icon{
+                position:absolute;
+                right:0;
+                top:0;
             }
         }
     </style>
 </head>
 <body>
     <div class="topnav" id="myTopnav">
-        <a href="#">Home</a>
-        <a href="#">News</a>
-        <a href="#">Contact</a>
-        <a href="#">About</a>
-        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-        <i class="fa fa-bars"></i></a>
-    </div>
+    <a href="#">Home</a>
+    <a href="#">News</a>
+    <a href="#">Contact</a>
+    <a href="#">About</a>
+    <button class="icon" onclick="myFunction()">&#9776</i></button>
     <script src="Bai_2_Minh_hoa_layout/js/main.js"></script>
+    </div>
 </body>
 </html>
